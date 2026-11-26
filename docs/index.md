@@ -35,10 +35,16 @@ var geeode = require('users/uzheoas/geeode:geeode.js');
 
 The Python implementation of `geeode` offers both the analytical functionality as well as the workflow functions.
 
-To use `geeode` from Python, install it from source via:
+To use `geeode` from Python, you can install the module from PyPI via:
 
-```python
+```bash
+pip install geeode
+```
+
+Alternatively, you can install the latest development version from source via:
+
+```bash
 git clone https://github.com/uzh-eoas/geeode.git
 cd geeode
-pip install .
+pip install -e .
 ```
