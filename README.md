@@ -49,13 +49,18 @@ This functionality makes use of Earth Engine's [script module](https://developer
 
 ### Python
 
-To make use of GEEODE's workflow functionality via Python, you can install the module from source via:
+To make use of GEEODE's workflow functionality via Python, you can install the module from PyPI via:
+
+```bash
+pip install geeode
+```
+
+Alternatively, you can install the latest development version from source via:
 
 ```bash
 git clone https://github.com/uzh-eoas/geeode.git
 cd geeode
 pip install -e .
-
 ```
 
 ## Tests
